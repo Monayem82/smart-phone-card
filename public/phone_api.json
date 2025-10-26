@@ -1,0 +1,425 @@
+[
+  {
+    "id": 2,
+    "brand": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "price": 1199,
+    "currency": "USD",
+    "release_date": "2023-09-22",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Apple A17 Pro",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "4422mAh",
+      "display": "6.7-inch OLED 120Hz",
+      "main_camera": "48MP + 12MP + 12MP"
+    },
+    "colors": ["Natural Titanium", "Blue Titanium", "White Titanium"],
+    "weight_g": 221,
+    "os": "iOS 17",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-max-1.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "brand": "Google",
+    "model": "Pixel 8 Pro",
+    "price": 999,
+    "currency": "USD",
+    "release_date": "2023-10-12",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Google Tensor G3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5050mAh",
+      "display": "6.7-inch OLED 120Hz",
+      "main_camera": "50MP + 48MP + 48MP"
+    },
+    "colors": ["Bay", "Obsidian", "Porcelain"],
+    "weight_g": 213,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/google/google-pixel-8-pro-1.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "brand": "OnePlus",
+    "model": "OnePlus 12",
+    "price": 799,
+    "currency": "USD",
+    "release_date": "2024-01-23",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 3",
+      "ram": "16GB",
+      "storage": "512GB",
+      "battery": "5400mAh",
+      "display": "6.82-inch AMOLED 120Hz",
+      "main_camera": "50MP + 48MP + 64MP"
+    },
+    "colors": ["Flare Black", "Flowy Emerald"],
+    "weight_g": 220,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-12-1.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "brand": "Xiaomi",
+    "model": "13 Ultra",
+    "price": 899,
+    "currency": "USD",
+    "release_date": "2023-04-18",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "512GB",
+      "battery": "5000mAh",
+      "display": "6.73-inch AMOLED QHD+",
+      "main_camera": "50MP + 50MP + 50MP + 50MP"
+    },
+    "colors": ["Olive Green", "Black", "White"],
+    "weight_g": 227,
+    "os": "Android 13",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-13-ultra-1.jpg",
+    "rating": 4.7
+  },
+  
+  {
+    "id": 7,
+    "brand": "Vivo",
+    "model": "X100 Pro",
+    "price": 899,
+    "currency": "USD",
+    "release_date": "2023-11-21",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Dimensity 9300",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5400mAh",
+      "display": "6.78-inch AMOLED 120Hz",
+      "main_camera": "50MP + 50MP + 50MP"
+    },
+    "colors": ["Startrail Blue", "Asteroid Black"],
+    "weight_g": 221,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-x100-pro-1.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "brand": "Realme",
+    "model": "GT 5 Pro",
+    "price": 699,
+    "currency": "USD",
+    "release_date": "2023-12-07",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5400mAh",
+      "display": "6.78-inch AMOLED 144Hz",
+      "main_camera": "50MP + 8MP + 50MP"
+    },
+    "colors": ["Red Rock", "Flowing Silver"],
+    "weight_g": 220,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": false,
+      "water_resistant": false
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/realme/realme-gt5-pro-1.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 10,
+    "brand": "Nothing",
+    "model": "Phone (2a)",
+    "price": 499,
+    "currency": "USD",
+    "release_date": "2024-03-05",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Dimensity 7200 Pro",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5000mAh",
+      "display": "6.7-inch AMOLED 120Hz",
+      "main_camera": "50MP + 50MP"
+    },
+    "colors": ["Black", "White"],
+    "weight_g": 190,
+    "os": "Android 14 (Nothing OS 2.5)",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": false
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/nothing/nothing-phone-2a-1.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 11,
+    "brand": "Sony",
+    "model": "Xperia 1 VI",
+    "price": 1199,
+    "currency": "USD",
+    "release_date": "2024-06-15",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5000mAh",
+      "display": "6.5-inch OLED 120Hz",
+      "main_camera": "48MP + 12MP + 12MP"
+    },
+    "colors": ["Black", "Platinum Silver"],
+    "weight_g": 192,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/sony/sony-xperia-1-vi-1.jpg",
+    "rating": 4.6
+  },
+  
+  {
+    "id": 14,
+    "brand": "Honor",
+    "model": "Magic6 Pro",
+    "price": 999,
+    "currency": "USD",
+    "release_date": "2024-01-10",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "512GB",
+      "battery": "5600mAh",
+      "display": "6.8-inch LTPO OLED 120Hz",
+      "main_camera": "50MP + 50MP + 180MP"
+    },
+    "colors": ["Black", "Epi Green"],
+    "weight_g": 225,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/honor/honor-magic6-pro-1.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": 15,
+    "brand": "Infinix",
+    "model": "Zero Ultra 5G",
+    "price": 499,
+    "currency": "USD",
+    "release_date": "2023-12-01",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Dimensity 920",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "4500mAh",
+      "display": "6.8-inch AMOLED 120Hz",
+      "main_camera": "200MP + 13MP + 2MP"
+    },
+    "colors": ["Coslight Silver", "Genesis Noir"],
+    "weight_g": 213,
+    "os": "Android 13",
+    "features": {
+      "5G": true,
+      "NFC": false,
+      "wireless_charging": false,
+      "water_resistant": false
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/infinix/infinix-zero-ultra-1.jpg",
+    "rating": 4.2
+  },
+  
+  {
+    "id": 17,
+    "brand": "Apple",
+    "model": "iPhone 14 Pro",
+    "price": 999,
+    "currency": "USD",
+    "release_date": "2022-09-16",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Apple A16 Bionic",
+      "ram": "6GB",
+      "storage": "256GB",
+      "battery": "3200mAh",
+      "display": "6.1-inch OLED 120Hz",
+      "main_camera": "48MP + 12MP + 12MP"
+    },
+    "colors": ["Deep Purple", "Silver", "Space Black"],
+    "weight_g": 206,
+    "os": "iOS 17",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-pro-1.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": 18,
+    "brand": "Google",
+    "model": "Pixel 7a",
+    "price": 499,
+    "currency": "USD",
+    "release_date": "2023-05-10",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Google Tensor G2",
+      "ram": "8GB",
+      "storage": "128GB",
+      "battery": "4385mAh",
+      "display": "6.1-inch OLED 90Hz",
+      "main_camera": "64MP + 13MP"
+    },
+    "colors": ["Charcoal", "Sea", "Snow"],
+    "weight_g": 193,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": true,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/google/google-pixel-7a-1.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": 20,
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro+ 5G",
+    "price": 449,
+    "currency": "USD",
+    "release_date": "2023-09-21",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Dimensity 7200 Ultra",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5000mAh",
+      "display": "6.67-inch AMOLED 120Hz",
+      "main_camera": "200MP + 8MP + 2MP"
+    },
+    "colors": ["Midnight Black", "Moonlight White", "Ocean Teal"],
+    "weight_g": 204,
+    "os": "Android 13",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": false,
+      "water_resistant": true
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-13-pro-plus-1.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": 21,
+    "brand": "Vivo",
+    "model": "V30 Pro",
+    "price": 599,
+    "currency": "USD",
+    "release_date": "2024-02-28",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Dimensity 8200",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5000mAh",
+      "display": "6.78-inch AMOLED 120Hz",
+      "main_camera": "50MP + 50MP + 50MP"
+    },
+    "colors": ["Waving Aqua", "Lush Green"],
+    "weight_g": 188,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": false,
+      "water_resistant": false
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-v30-pro-1.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": 23,
+    "brand": "Realme",
+    "model": "12 Pro+ 5G",
+    "price": 459,
+    "currency": "USD",
+    "release_date": "2024-01-29",
+    "in_stock": true,
+    "specs": {
+      "cpu": "Snapdragon 7s Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "battery": "5000mAh",
+      "display": "6.7-inch AMOLED 120Hz",
+      "main_camera": "64MP + 8MP + 2MP"
+    },
+    "colors": ["Submarine Blue", "Navigator Beige"],
+    "weight_g": 196,
+    "os": "Android 14",
+    "features": {
+      "5G": true,
+      "NFC": true,
+      "wireless_charging": false,
+      "water_resistant": false
+    },
+    "image": "https://fdn2.gsmarena.com/vv/pics/realme/realme-12-pro-plus-1.jpg",
+    "rating": 4.4
+  }
+]

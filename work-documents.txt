@@ -1,0 +1,2 @@
+1. Create project
+2. crate a json with fake data in smart phone
